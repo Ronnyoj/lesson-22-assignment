@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Git & GitHub Learning Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">Git<span>Hub Academy</span></div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Introduction</a></li>
+                <li><a href="#commands">Git Commands</a></li>
+                <li><a href="#workflow">Workflow</a></li>
+                <li><a href="#collaboration">Collaboration</a></li>
+                <li><a href="#contact">Feedback</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="intro">LEARN • TRACK • COLLABORATE</p>
+
+            <h1>Understanding <span>Git & Version Control</span></h1>
+
+            <p class="hero-description">
+                Discover how developers manage code, track project changes
+                and collaborate effectively using Git and GitHub.
+                Build your knowledge of modern software development.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#about" class="btn primary-btn">
+                    Start Learning
+                </a>
+
+                <a href="#commands" class="btn secondary-btn">
+                    Explore Commands
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="code-card">
+                <div class="code-header">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="code-content">
+                    <p><span>$</span> git init</p>
+                    <p><span>$</span> git add .</p>
+                    <p><span>$</span> git commit -m "Initial commit"</p>
+                    <p><span>$</span> git push origin main</p>
+
+                    <h3>Version Control Made Simple.</h3>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Introduction -->
+    <section class="section" id="about">
+
+        <div class="section-heading">
+            <p>GETTING STARTED</p>
+            <h2>What is <span>Version Control?</span></h2>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-text">
+
+                <h3>Understanding Version Control Systems</h3>
+
+                <p>
+                    Version control is a system that records changes made
+                    to files over time. It allows developers to track
+                    modifications, restore previous versions and manage
+                    different stages of a software project.
+                </p>
+
+                <p>
+                    Instead of keeping multiple copies of the same project,
+                    developers use version control to maintain an organized
+                    history of their work.
+                </p>
+
+                <p>
+                    Git is one of the most widely used version control
+                    systems in modern software development.
+                </p>
+
+                <a href="#commands" class="btn primary-btn">
+                    Explore Git Commands
+                </a>
+
+            </div>
+
+            <div class="about-card">
+
+                <div class="about-icon">🔄</div>
+
+                <h3>Why Version Control?</h3>
+
+                <ul>
+                    <li>Track project changes.</li>
+                    <li>Recover previous versions.</li>
+                    <li>Work with other developers.</li>
+                    <li>Manage different branches.</li>
+                    <li>Maintain project history.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Git Concepts -->
+    <section class="skills section">
+
+        <div class="section-heading">
+            <p>CORE CONCEPTS</p>
+            <h2>Important <span>Git Concepts</span></h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <div class="skill-icon">📁</div>
+                <h3>Repository</h3>
+                <p>
+                    A repository stores project files and their
+                    version history.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">📸</div>
+                <h3>Commit</h3>
+                <p>
+                    A commit records a snapshot of changes
+                    made to a project.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🌿</div>
+                <h3>Branch</h3>
+                <p>
+                    A branch allows developers to work on
+                    features independently.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">☁️</div>
+                <h3>GitHub</h3>
+                <p>
+                    GitHub hosts Git repositories online
+                    and supports collaboration.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Git Commands -->
+    <section class="section" id="commands">
+
+        <div class="section-heading">
+            <p>COMMAND LINE BASICS</p>
+            <h2>Essential <span>Git Commands</span></h2>
+        </div>
+
+        <div class="commands-container">
+
+            <div class="command-card">
+                <h3>Initialize Repository</h3>
+
+                <code>git init</code>
+
+                <p>
+                    Creates a new Git repository in the current directory.
+                </p>
+            </div>
+
+            <div class="command-card">
+                <h3>Check Repository Status</h3>
+
+                <code>git status</code>
+
+                <p>
+                    Shows modified, staged and untracked files.
+                </p>
+            </div>
+
+            <div class="command-card">
+                <h3>Stage Changes</h3>
+
+                <code>git add .</code>
+
+                <p>
+                    Adds all current changes to the staging area.
+                </p>
+            </div>
+
+            <div class="command-card">
+                <h3>Commit Changes</h3>
+
+                <code>git commit -m "message"</code>
+
+                <p>
+                    Saves staged changes in the repository history.
+                </p>
+            </div>
+
+            <div class="command-card">
+                <h3>Push Changes</h3>
+
+                <code>git push origin main</code>
+
+                <p>
+                    Uploads local commits to the remote repository.
+                </p>
+            </div>
+
+            <div class="command-card">
+                <h3>Clone Repository</h3>
+
+                <code>git clone repository-url</code>
+
+                <p>
+                    Downloads an existing remote repository to your computer.
+                </p>
+            </div>
+
+            <div class="command-card">
+                <h3>Create a Branch</h3>
+
+                <code>git checkout -b feature-name</code>
+
+                <p>
+                    Creates and switches to a new development branch.
+                </p>
+            </div>
+
+            <div class="command-card">
+                <h3>Pull Changes</h3>
+
+                <code>git pull origin main</code>
+
+                <p>
+                    Downloads and integrates changes from a remote branch.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Git Workflow -->
+    <section class="section workflow-section" id="workflow">
+
+        <div class="section-heading">
+            <p>HOW DEVELOPERS WORK</p>
+            <h2>The Git <span>Workflow</span></h2>
+        </div>
+
+        <div class="workflow-container">
+
+            <div class="workflow-step">
+                <div class="step-number">01</div>
+                <h3>Initialize</h3>
+                <code>git init</code>
+                <p>Create or initialize a repository.</p>
+            </div>
+
+            <div class="workflow-step">
+                <div class="step-number">02</div>
+                <h3>Stage</h3>
+                <code>git add .</code>
+                <p>Select changes to include in a commit.</p>
+            </div>
+
+            <div class="workflow-step">
+                <div class="step-number">03</div>
+                <h3>Commit</h3>
+                <code>git commit</code>
+                <p>Save a snapshot of your changes.</p>
+            </div>
+
+            <div class="workflow-step">
+                <div class="step-number">04</div>
+                <h3>Push</h3>
+                <code>git push</code>
+                <p>Upload commits to GitHub.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Collaboration -->
+    <section class="section" id="collaboration">
+
+        <div class="section-heading">
+            <p>TEAM DEVELOPMENT</p>
+            <h2>GitHub <span>Collaboration</span></h2>
+        </div>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-image">🌿</div>
+
+                <div class="project-info">
+                    <h3>Feature Branches</h3>
+
+                    <p>
+                        Developers create separate branches to work
+                        on features without directly changing the
+                        main project.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔍</div>
+
+                <div class="project-info">
+                    <h3>Pull Requests</h3>
+
+                    <p>
+                        Pull requests allow developers to propose,
+                        review and discuss changes before merging
+                        them into another branch.
+                    </p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🤝</div>
+
+                <div class="project-info">
+                    <h3>Merging</h3>
+
+                    <p>
+                        Merging combines changes from one branch
+                        into another, helping teams integrate
+                        their work.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Interactive Learning -->
+    <section class="section quiz-section">
+
+        <div class="section-heading">
+            <p>TEST YOUR KNOWLEDGE</p>
+            <h2>Quick Git <span>Quiz</span></h2>
+        </div>
+
+        <div class="quiz-container">
+
+            <h3>What Git command saves staged changes into repository history?</h3>
+
+            <div class="quiz-options">
+
+                <button class="quiz-option" data-answer="wrong">
+                    A. git push
+                </button>
+
+                <button class="quiz-option" data-answer="correct">
+                    B. git commit
+                </button>
+
+                <button class="quiz-option" data-answer="wrong">
+                    C. git clone
+                </button>
+
+                <button class="quiz-option" data-answer="wrong">
+                    D. git pull
+                </button>
+
+            </div>
+
+            <p id="quizResult"></p>
+
+            <button id="resetQuiz" class="btn primary-btn">
+                Try Again
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Feedback -->
+    <section class="section contact" id="contact">
+
+        <div class="section-heading">
+            <p>SHARE YOUR THOUGHTS</p>
+            <h2>Learning <span>Feedback</span></h2>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>Keep Learning Git!</h3>
+
+                <p>
+                    Version control is an important part of software
+                    development. Practising Git commands and using
+                    GitHub projects can help strengthen your skills.
+                </p>
+
+                <div class="contact-item">
+                    📚 Learn through practical exercises.
+                </div>
+
+                <div class="contact-item">
+                    💻 Practise using the terminal.
+                </div>
+
+                <div class="contact-item">
+                    🤝 Collaborate with other developers.
+                </div>
+
+            </div>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="What have you learned about Git?"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn primary-btn">
+                    Submit Feedback
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>GitHub Academy</h3>
+
+        <p>
+            Understanding Version Control,
+            One Commit at a Time.
+        </p>
+
+        <p class="copyright">
+            &copy; 2026 Git & GitHub Learning Hub.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
